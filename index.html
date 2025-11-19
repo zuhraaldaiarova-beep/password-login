@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ky">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Jebesoft LMS — Кирүү</title>
+<meta name="description" content="Jebesoft LMS — колдонуучунун кирүү баракчасы" />
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<main class="container" aria-labelledby="jebesoft-heading">
+  <section class="panel-left" aria-hidden="false">
+    <div class="brand-mark" aria-hidden="true">
+      <!-- Replace src with actual Jebesoft logo (SVG/PNG). Keep alt accurate. -->
+      <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='64' height='64'><rect rx='12' width='100%' height='100%' fill='%230066FF'/><text x='50%' y='56%' font-size='28' font-family='Arial' fill='white' text-anchor='middle' alignment-baseline='middle'>J</text></svg>" alt="Jebesoft логотиби">
+      <div>
+        <div style="font-weight:700">Jebesoft LMS</div>
+        <div style="font-size:13px;color:var(--muted)">Курстар, тапшырмалар жана прогресс — бир платформада</div>
+      </div>
+    </div>
+
+    <h1 class="h1" id="jebesoft-heading">Билимге тез жана коопсуз кирүү</h1>
+    <p class="lead">Колдонуучу аккаунтуңузга кирип, тапшырмаларга, тесттерге жана материалдарга ылдам жеткиле. Эгер жаңы болсоң — "Катталуу" баскычын басып каттал.</p>
+
+    <ul style="color:var(--muted);padding-left:18px;margin:8px 0 0 0;">
+      <li>Коопсуз (HTTPS, 2FA)</li>
+      <li>Мобилдик жана десктоп үчүн оптимизацияланган</li>
+      <li>Аналитика жана окуу прогресси</li>
+    </ul>
+  </section>
+
+  <section class="card" aria-labelledby="login-title">
+    <header class="form-head">
+      <h2 id="login-title">Системага кирүү</h2>
+      <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='28' height='28'><circle cx='14' cy='14' r='14' fill='%230066FF'/></svg>" alt="" style="opacity:0.8">
+    </header>
+
+    <form id="loginForm" class="form" novalidate autocomplete="on" action="#" method="post" aria-describedby="form-desc">
+      <p id="form-desc">Электрондук почта жана сырсөздү киргизиңиз.</p>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" inputmode="email" placeholder="you@jebesoft.edu" required aria-required="true" autocomplete="email">
+        <div id="emailError" class="error" aria-live="polite" style="display:none"></div>
+      </div>
+
+      <div class="form-group">
+        <label for="password">Сырсөз</label>
+        <input id="password" name="password" type="password" placeholder="••••••••" required aria-required="true" autocomplete="current-password" minlength="8">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:6px">
+          <label class="small"><input id="showPassword" type="checkbox" aria-label="Show password"> Показать пароль</label>
+          <a href="#" class="link" style="font-size:13px">Сырсөздү унутуңузбу?</a>
+        </div>
+        <div id="passwordError" class="error" aria-live="polite" style="display:none"></div>
+      </div>
+
+      <div>
+        <button type="submit" class="primary" id="submitBtn">Кирүү</button>
+      </div>
+
+      <div class="actions">
+        <span class="small">Жаңы колдонуучу? <a href="#" class="link">Катталуу</a></span>
+        <span class="small" aria-hidden="true">·</span>
+        <a href="#" class="link">Көмөк</a>
+      </div>
+    </form>
+  </section>
+</main>
+<script src="./script.js"></script>
+</body>
+</html>
